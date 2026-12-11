@@ -8,8 +8,9 @@
     {
       "name": "seekerscore",
       "source": "./",
-      "description": "Match your résumé to live jobs and check it against a job description (read-only)."
+      "description": "Match your résumé to live jobs and check it against a job description (read-only).",
+      "version": "1.1.1"
     }
   ],
-  "description": "Seeker (seekerscore.com): match a résumé to live jobs and check it against a job description, read-only."
+  "description": "Seeker: match a résumé to live jobs and check it against a job description, read-only."
 }

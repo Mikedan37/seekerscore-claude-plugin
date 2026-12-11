@@ -5,9 +5,7 @@ argument-hint: "[path to résumé file, or leave empty to paste it]"
 
 Match the user's résumé to live jobs with Seeker.
 
-Résumé source: $ARGUMENTS
-
-1. If a file path was given above, read that file as the résumé. For a PDF or DOCX, extract the text if you can;
+1. If a file path was given with this command, read that file as the résumé. For a PDF or DOCX, extract the text if you can;
    otherwise ask the user to paste it. If nothing was given, ask the user to paste their résumé text and stop there.
 2. Leave out the phone number and home address before sending; they are not needed.
 3. If the résumé text is under 200 characters, ask for the full résumé instead of calling the tool.

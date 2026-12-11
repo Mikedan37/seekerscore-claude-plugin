@@ -1,6 +1,6 @@
 ---
 name: match-jobs
-description: Find live, open jobs that fit the user's résumé using Seeker (seekerscore.com). Use when the user shares a résumé or CV (pasted text or a local file) and asks which jobs fit them, what to apply to, or to search jobs for their background.
+description: Find live, open jobs that fit the user's résumé using Seeker. Use when the user shares a résumé or CV (pasted text or a local file) and asks which jobs fit them, what to apply to, or to search jobs for their background.
 ---
 
 # Match a résumé to live jobs

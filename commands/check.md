@@ -5,9 +5,7 @@ argument-hint: "[résumé file] [job description file]"
 
 Compare the user's résumé with one job description using Seeker.
 
-Inputs: $ARGUMENTS
-
-1. If two file paths were given above, the first is the résumé and the second is the job description; read both.
+1. If two file paths were given with this command, the first is the résumé and the second is the job description; read both.
    If one is missing, ask the user to paste it. If the user only has a job URL, ask them to paste the description
    instead of fetching it.
 2. Leave out the phone number and home address from the résumé. Both texts need at least 200 characters.

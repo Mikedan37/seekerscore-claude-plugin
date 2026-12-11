@@ -1,7 +1,7 @@
 {
   "name": "seekerscore",
   "displayName": "Seeker",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Match your résumé to live job postings and check it against a specific job description, from Claude. Read-only: Seeker never applies to jobs from here.",
   "author": {
     "name": "Seeker",
