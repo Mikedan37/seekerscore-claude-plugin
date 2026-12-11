@@ -16,7 +16,7 @@ You can also just ask ("which open jobs fit my résumé in resume.md?") and the 
 
 | Tool | What you get |
 |---|---|
-| `match_resume` | The 5 live postings that best fit your résumé, from Seeker's 350,000+ jobs: title, company, location, fit label, reason, link. Takes up to a minute; the first match for a new résumé can need a second call, which the plugin makes once. |
+| `match_resume` | The 5 live job postings that best fit your résumé: title, company, location, fit label, reason, link. Takes up to a minute; the first match for a new résumé can need a second call, which the plugin makes once. |
 | `check_resume_against_job` | Skill overlap with one job description, matched skills, missing required and preferred skills, experience-level fit. |
 
 Both tools are **read-only**. Seeker never applies to jobs from here and needs no account.
