@@ -1,6 +1,6 @@
 ---
 name: check-resume
-description: Compare the user's résumé with one specific job description using Seeker (seekerscore.com), showing skill overlap, matched skills, missing required and preferred skills, and experience-level fit. Use when the user asks how well they fit a job, what is missing for a role, or whether to tailor their résumé for a posting.
+description: Compare the user's résumé with one specific job description using Seeker, showing skill overlap, matched skills, missing required and preferred skills, and experience-level fit. Use when the user asks how well they fit a job, what is missing for a role, or whether to tailor their résumé for a posting.
 ---
 
 # Check a résumé against one job
